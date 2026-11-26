@@ -1,9 +1,5 @@
-/*--- My Font ---*/
-/*regular*/
-/*@font-face {
-    font-family: 'Name';
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-    src: url('../assets/fonts/filename.woff2') format('woff2');
-}*/
+/*--- Saknitra Fonts ---*/
+/* Fraunces (Titel), Figtree (Text), Caveat (Handschrift) werden über
+   backend/enqueue/index.php von Google Fonts geladen.
+   Tipp: Für den Datenschutz können die Schriften später als .woff2 in
+   frontend/assets/fonts abgelegt und hier per @font-face eingebunden werden. */

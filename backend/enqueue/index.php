@@ -4,6 +4,14 @@
  */
 
 add_action('wp_enqueue_scripts', function () {
+    // → Schriften laut Styleguide: Fraunces (Titel), Figtree (Text), Caveat (Handschrift)
+    wp_enqueue_style(
+        'saknitra-fonts',
+        'https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Figtree:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap',
+        [],
+        null
+    );
+
     // → Allgemeines Script, wird auf jeder Seite geladen
     wp_enqueue_script(
         'main',

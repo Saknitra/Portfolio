@@ -43,6 +43,8 @@ Container::make('post_meta', 'Module')
                         Field::make('text', 'worldsubtitle', 'Weltenuntertitel')->set_required(),
                         Field::make('text', 'worldlead', 'Weltenlead')->set_required(),
                         Field::make('text', 'citation', 'Zitat')->set_required(),
+                        Field::make('text', 'link_url', 'Link zur Weltenseite')
+                            ->set_attribute('type', 'url'),
                     ])
             ])
 
