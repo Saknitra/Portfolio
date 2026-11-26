@@ -398,7 +398,8 @@ function render_modules (): void {
                 break;
 
             case 'origin':
-                $module['icon'] = $media($module['icon']);
+                // → Feld heisst im Backend «image» (Bild), das Template zeigt es als «icon» an
+                $module['icon'] = $media($module['image'] ?? null);
                 break;
 
             case 'project_highlight':

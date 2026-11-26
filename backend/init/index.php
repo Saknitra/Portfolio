@@ -138,3 +138,11 @@ function block_disabled_design_pages (): void {
 }
 
 add_action('admin_init', 'block_disabled_design_pages');
+
+// -> Slug der Seite als Klasse am <body> (z. B. "page-move"), damit das CSS die Welt-Seiten erkennt
+add_filter('body_class', function ($classes) {
+    if (is_page()) {
+        $classes[] = 'page-' . get_post_field('post_name', get_queried_object_id());
+    }
+    return $classes;
+});
